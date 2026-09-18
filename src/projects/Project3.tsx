@@ -1,4 +1,4 @@
-import { IntroBlock, TextBlock, ImageRow, Spacer, CreditsBlock } from "../components/UI";
+import { IntroBlock, TextBlock, ImageRow, Spacer, CreditsBlock, ExhibitionLabel } from "../components/UI";
 import { PROJECTS_DATA } from "../ProjectsData";
 
 export const Project3 = ({ openLightbox }: { openLightbox: (index: number) => void }) => {
@@ -11,6 +11,12 @@ export const Project3 = ({ openLightbox }: { openLightbox: (index: number) => vo
         year="2025"
         text="For the realization of our project, we had the opportunity to visit the RAI Production Center in Milan, located at Corso Sempione, 27. We created an evocative video centered on Auditorium A that tells the story of the space with detailed images and animations. Additionally, a tactile artifact allows exploration of materials and textures, making the experience multisensory and accessible from a distance."
         link="https://youtu.be/78ZmvF0-YgU"
+      />
+
+      <ExhibitionLabel
+        title="BookCity Milano 2026"
+        subtitle={<>November 26 — video &amp; tactile artifact presented at the RAI Production Center, Corso Sempione 27, Milan</>}
+        onClick={() => openLightbox(0)}
       />
 
       <Spacer size={5} />
@@ -81,12 +87,12 @@ export const Project3 = ({ openLightbox }: { openLightbox: (index: number) => vo
         leftTitle="Motion Design - Laboratorio di progettazione di artefatti e sistemi complessi"
         leftBody={["Dina Riccò", "Gian Luca Balzerano", "\u00A0", "Alberto Barone, Lorenzo Maffei,", "Giulia Martimucci, Alessandro Zamperini"]}
         rightTitle="Group"
-        rightBody={["Tommaso Spadaro", "Andrea Gatti", "Nicolò Armelin", "Marco Brigenti"]}
+        rightBody={["Luca Squarcella", "Tommaso Spadaro", "Andrea Gatti", "Nicolò Armelin", "Marco Brigenti"]}
         logos={[
-          "/logos/polimi.png",
-          "/logos/rai.png",
-          "/logos/controsenso.png",
-          "/logos/istituto-ciechi.png"
+          "/logos/polimi.webp",
+          "/logos/rai.webp",
+          "/logos/controsenso.webp",
+          "/logos/istituto-ciechi.webp"
         ]}
       />
     </>

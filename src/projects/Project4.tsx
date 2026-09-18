@@ -99,11 +99,11 @@ export const Project4 = ({ openLightbox }: { openLightbox: (index: number) => vo
         leftTitle="Event Design"
         leftBody={["Luca Fois", "Renato Ocone", "\u00A0", "Camilla Guerci"]}
         rightTitle="Group"
-        rightBody={["Nicolò Armelin", "Andrea Gatti"]}
+        rightBody={["Luca Squarcella", "Nicolò Armelin", "Andrea Gatti"]}
         logos={[
-          "/logos/polimi.png",
-          "/logos/stc.png",
-          "/logos/tiger.png"
+          "/logos/polimi.webp",
+          "/logos/stc.webp",
+          "/logos/tiger.webp"
         ]}
       />
     </>

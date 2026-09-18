@@ -125,8 +125,8 @@ export const Project2 = ({ openLightbox }: { openLightbox: (index: number) => vo
         rightTitle=""
         rightBody={[]}
         logos={[
-          "/logos/unich.png",
-          "/logos/design.png"
+          "/logos/unich.webp",
+          "/logos/design.webp"
         ]}
       />
     </>

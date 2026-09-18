@@ -100,7 +100,17 @@ function App() {
         <Box ref={containerRef} sx={{ position: "relative", flexGrow: 1, width: "100%", height: "100%", padding: "40px" }}>
           {cardsWithPosition.map((card) => (
             <div key={card.id} onClick={() => handleOpenProject(card.id)} style={{ cursor: 'pointer' }}>
-              <ProjectCard id={card.id} title={card.title} coverImage={card.cover} top={String(card.top)} left={String(card.left)} />
+              <ProjectCard
+                id={card.id}
+                title={card.title}
+                coverImage={card.cover}
+                coverVideo={card.coverVideo}
+                coverVideos={card.coverVideos}
+                shuffleCover={card.shuffleCover}
+                hoverVideo={card.hoverVideo}
+                top={String(card.top)}
+                left={String(card.left)}
+              />
             </div>
           ))}
         </Box>

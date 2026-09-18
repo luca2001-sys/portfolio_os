@@ -95,7 +95,7 @@ export const Project8 = ({ openLightbox }: { openLightbox: (index: number) => vo
         leftTitle="Lead Artist & Creative Direction"
         leftBody={[]}
         rightTitle="Collaborators"
-        rightBody={["Fatmir Bylyshi", "Ugo Bylyshi", "Giuseppe Steduto"]}
+        rightBody={["Luca Squarcella", "Fatmir Bylyshi", "Ugo Bylyshi", "Giuseppe Steduto"]}
         logos={[]}
       />
     </>

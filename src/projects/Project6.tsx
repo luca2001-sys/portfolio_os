@@ -120,7 +120,7 @@ export const Project6 = ({ openLightbox }: { openLightbox: (index: number) => vo
         rightTitle=""
         rightBody={[]}
         logos={[
-          "/logos/pdf.png"
+          "/logos/pdf.webp"
         ]}
       />
     </>

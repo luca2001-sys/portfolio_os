@@ -1,4 +1,4 @@
-import { IntroBlock, TextBlock, ImageRow, Spacer, CreditsBlock, DoubleVideo, SingleVideo } from "../components/UI";
+import { IntroBlock, TextBlock, ImageRow, Spacer, CreditsBlock, DoubleVideo, SingleVideo, ExhibitionLabel } from "../components/UI";
 import { PROJECTS_DATA } from "../ProjectsData";
 
 export const Project9 = ({ openLightbox }: { openLightbox: (index: number) => void }) => {
@@ -8,7 +8,7 @@ export const Project9 = ({ openLightbox }: { openLightbox: (index: number) => vo
     <>
       {/* 1. INTRO BLOCK */}
       <IntroBlock
-        year="2025"
+        year="2026"
         text={
           <>
             A village that does not exist, built entirely on the expectations of its visitors. <u>“Vallechiara: The Illusion of the Authentic”</u> is a critical project analyzing the fracture between territorial reality and media representation.
@@ -17,6 +17,12 @@ export const Project9 = ({ openLightbox }: { openLightbox: (index: number) => vo
           </>
         }
         link="https://youtu.be/oJlnsYRFJxk"
+      />
+
+      <ExhibitionLabel
+        title="Milan Design Week 2026"
+        subtitle={<>Fabbrica del Vapore, Milan — on display as part of the group exhibition "Interdependence – Past, Present, Future"</>}
+        onClick={() => openLightbox(0)}
       />
 
       <Spacer size={5} />
@@ -215,10 +221,10 @@ export const Project9 = ({ openLightbox }: { openLightbox: (index: number) => vo
         leftTitle="Laboratorio di Sistesi Finale"
         leftBody={["Daniela Calabi", "Clorinda Galasso", "Marco Quaggiotto"]}
         rightTitle="Group"
-        rightBody={["Andrea Gatti", "Arianna Lualdi", "Corinne Lisa Paterlini", "Elisa Paganoni"]}
+        rightBody={["Luca Squarcella", "Andrea Gatti", "Arianna Lualdi", "Corinne Lisa Paterlini", "Elisa Paganoni"]}
         logos={[
-          "/logos/polimi.png",
-          "/logos/dcxt.png"
+          "/logos/polimi.webp",
+          "/logos/dcxt.webp"
         ]}
       />
 

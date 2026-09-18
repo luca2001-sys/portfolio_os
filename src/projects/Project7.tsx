@@ -146,10 +146,10 @@ export const Project7 = ({ openLightbox }: { openLightbox: (index: number) => vo
         leftTitle="Motion Design"
         leftBody={["Vincenzo Maselli"]}
         rightTitle="Group"
-        rightBody={["Alessandro Caricato", "Kevin Lagatta", "Nicolò Tammaro"]}
+        rightBody={["Luca Squarcella", "Alessandro Caricato", "Kevin Lagatta", "Nicolò Tammaro"]}
         logos={[
-          "/logos/unich.png",
-          "/logos/design.png",
+          "/logos/unich.webp",
+          "/logos/design.webp",
         ]}
       />
     </>

@@ -162,10 +162,10 @@ export const Project1 = ({ openLightbox }: { openLightbox: (index: number) => vo
         leftTitle="Interaction Design - Laboratorio di sistemi per l’interazione"
         leftBody={["Marco Quaggiotto", "Emanuele Della Valle", "Matteo Valoriani", "\u00A0", "Maria Tasca"]}
         rightTitle="Group"
-        rightBody={["Nicolò Armelin", "Carlotta Barchi", "Cosimo Gambarelli", "Andrea Gatti"]}
+        rightBody={["Luca Squarcella", "Nicolò Armelin", "Carlotta Barchi", "Cosimo Gambarelli", "Andrea Gatti"]}
         logos={[
-          "/logos/polimi.png",
-          "/logos/pac.png"
+          "/logos/polimi.webp",
+          "/logos/pac.webp"
         ]}
       />
     </>
