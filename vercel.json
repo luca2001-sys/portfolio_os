@@ -1,8 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
-    { "source": "/theoria", "destination": "https://theoria-lucasquarcella.netlify.app/theoria/" },
-    { "source": "/theoria/:path*", "destination": "https://theoria-lucasquarcella.netlify.app/:path*" },
+    { "source": "/theoria", "destination": "https://theoria-alpha.vercel.app/theoria/" },
+    { "source": "/theoria/", "destination": "https://theoria-alpha.vercel.app/theoria/" },
+    { "source": "/theoria/:path*", "destination": "https://theoria-alpha.vercel.app/:path*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
