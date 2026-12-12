@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/theoria", "destination": "https://theoria-lucasquarcella.netlify.app/theoria/" },
+    { "source": "/theoria/:path*", "destination": "https://theoria-lucasquarcella.netlify.app/:path*" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
